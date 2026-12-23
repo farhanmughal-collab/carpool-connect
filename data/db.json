@@ -1,0 +1,148 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Ayesha Khan",
+      "email": "ayesha@demo.com",
+      "password": "demo123",
+      "role": "Rider",
+      "city": "Islamabad",
+      "rating": 4.9,
+      "trips": 18,
+      "avatar": "AK"
+    },
+    {
+      "id": "u2",
+      "name": "Hamza Ali",
+      "email": "hamza@demo.com",
+      "password": "demo123",
+      "role": "Driver",
+      "city": "Rawalpindi",
+      "rating": 4.9,
+      "trips": 42,
+      "avatar": "HA"
+    },
+    {
+      "id": "u3",
+      "name": "Sara Ahmed",
+      "email": "sara@demo.com",
+      "password": "demo123",
+      "role": "Driver",
+      "city": "Lahore",
+      "rating": 5,
+      "trips": 31,
+      "avatar": "SA"
+    },
+    {
+      "id": "f57b6149-6fe1-44c8-b753-0cc91255eabc",
+      "name": "Farhan Mughal",
+      "email": "fm4900105@gmail.com",
+      "password": "123456",
+      "role": "Rider",
+      "city": "Islamabad",
+      "rating": 5,
+      "trips": 0,
+      "avatar": "FM"
+    }
+  ],
+  "rides": [
+    {
+      "from": "baraligala",
+      "to": "kotli",
+      "date": "2026-12-11",
+      "time": "08:00",
+      "seats": 3,
+      "price": 800,
+      "car": "corola",
+      "plate": "0438",
+      "note": "barali gala gali",
+      "driverId": "f57b6149-6fe1-44c8-b753-0cc91255eabc",
+      "id": "5006d8be-ef3a-4e40-9913-a9e6b11883dc",
+      "status": "active"
+    },
+    {
+      "id": "r1",
+      "driverId": "u2",
+      "from": "Islamabad",
+      "to": "Lahore",
+      "date": "2026-11-20",
+      "time": "08:30",
+      "seats": 3,
+      "price": 1800,
+      "car": "Toyota Corolla",
+      "plate": "ICT-4821",
+      "note": "Motorway route · AC · 1 luggage",
+      "status": "active"
+    },
+    {
+      "id": "r2",
+      "driverId": "u3",
+      "from": "Lahore",
+      "to": "Islamabad",
+      "date": "2026-11-21",
+      "time": "09:00",
+      "seats": 2,
+      "price": 2000,
+      "car": "Honda Civic",
+      "plate": "LEA-2208",
+      "note": "Comfortable ride, one stop",
+      "status": "active"
+    },
+    {
+      "id": "r3",
+      "driverId": "u2",
+      "from": "Rawalpindi",
+      "to": "Murree",
+      "date": "2026-11-22",
+      "time": "07:15",
+      "seats": 3,
+      "price": 900,
+      "car": "Toyota Corolla",
+      "plate": "ICT-4821",
+      "note": "Scenic morning trip",
+      "status": "active"
+    },
+    {
+      "id": "r4",
+      "driverId": "u3",
+      "from": "Islamabad",
+      "to": "Peshawar",
+      "date": "2026-11-23",
+      "time": "10:00",
+      "seats": 2,
+      "price": 1100,
+      "car": "Honda Civic",
+      "plate": "LEA-2208",
+      "note": "Direct motorway trip",
+      "status": "active"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "d16864d0-63d8-431f-8124-7304634cff4e",
+      "rideId": "r1",
+      "riderId": "f57b6149-6fe1-44c8-b753-0cc91255eabc",
+      "driverId": "u2",
+      "seats": 1,
+      "status": "pending",
+      "createdAt": "2026-11-29T13:27:24.600Z"
+    }
+  ],
+  "messages": [],
+  "posts": [
+    {
+      "id": "p1",
+      "userId": "u2",
+      "text": "Heading to Lahore on Friday morning. Two seats available — let's split the fuel and make the trip better!",
+      "likes": 12,
+      "createdAt": "2026-11-16T15:53:17.093Z"
+    },
+    {
+      "id": "p2",
+      "userId": "u3",
+      "text": "Quick reminder: please confirm your seat before departure so drivers can plan the route.",
+      "likes": 8,
+      "createdAt": "2026-11-16T15:53:17.094Z"
+    }
+  ]
+}
