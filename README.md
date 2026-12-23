@@ -11,3 +11,5 @@ Under Development
 The main objective of Carpool Connect is to make ride sharing easier and more convenient.
 ## Project Status
 This project is currently under development.
+## Future Improvements
+More features and improvements will be added in future updates.
