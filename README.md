@@ -7,3 +7,5 @@ The purpose of this project is to provide a platform for people interested in sh
 
 ## Project Status
 Under Development
+## Main Objective
+The main objective of Carpool Connect is to make ride sharing easier and more convenient.
